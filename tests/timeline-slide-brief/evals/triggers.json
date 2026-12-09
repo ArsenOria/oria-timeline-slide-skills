@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Build a PowerPoint timeline slide brief from this project milestone JSON.",
+    "List dated milestones for the axis and show held milestones separately.",
+    "Prepare a sourced timeline slide with recorded status labels and dates."
+  ],
+  "should_not_trigger": [
+    "Generate a new PowerPoint file without supplied milestones.",
+    "Calculate the critical path and task durations.",
+    "Book a calendar event for every team member."
+  ]
+}

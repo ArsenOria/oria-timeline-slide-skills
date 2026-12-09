@@ -1,0 +1,14 @@
+{
+  "name": "oria-timeline-slide",
+  "owner": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "plugins": [
+    {
+      "name": "oria-timeline-slide",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Audit milestone dates and dependencies and prepare a sourced timeline slide brief."
+    }
+  ]
+}

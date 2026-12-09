@@ -1,0 +1,69 @@
+{
+  "id": "skill-comparison",
+  "title": "Timeline Slide",
+  "right_title": "Oria connector",
+  "right_kind": "documented",
+  "story": {
+    "headline": [
+      "Timeline Slide"
+    ],
+    "description": "Check milestone dates and dependencies before design.",
+    "result": {
+      "label": "Claude milestone audit",
+      "value": "3 ready to plot · 1 held",
+      "detail": "Review feedback has no recorded date."
+    },
+    "draft": {
+      "label": "Recorded milestones",
+      "headline": "West Quay wayfinding pilot",
+      "rows": [
+        [
+          "Window start",
+          "01 Dec 2026"
+        ],
+        [
+          "Window end",
+          "23 Dec 2026"
+        ],
+        [
+          "Feedback review",
+          "Date unrecorded"
+        ]
+      ],
+      "note": "The pilot plan records feedback review without a date.",
+      "highlight": true
+    },
+    "slide": {
+      "eyebrow": "West Quay / Wayfinding pilot",
+      "headline": "Three dates anchor the pilot",
+      "exhibit": {
+        "type": "timeline",
+        "start": "2026-12-01",
+        "end": "2026-12-23",
+        "milestones": [
+          {
+            "label": "Sign off plan",
+            "date": "2026-12-04",
+            "status": "complete"
+          },
+          {
+            "label": "Install signs",
+            "date": "2026-12-09",
+            "status": "planned"
+          },
+          {
+            "label": "Open pilot",
+            "date": "2026-12-18",
+            "status": "at risk"
+          }
+        ]
+      },
+      "note": "Date sources: decision log 4, work order 7 and pilot plan 3."
+    },
+    "flow": [
+      "Read the milestone record",
+      "Review dates and dependencies",
+      "Export editable PowerPoint with Oria"
+    ]
+  }
+}

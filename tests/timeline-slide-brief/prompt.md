@@ -1,0 +1,1 @@
+Use the oria-timeline-slide:timeline-slide-brief skill with west-quay.json in this directory. Activate the skill. Invoke the bundled build_brief.py script with one direct Python Bash command. Use Read if a reference is needed. Return stdout byte-for-byte, with no prose before or after and no code fences.

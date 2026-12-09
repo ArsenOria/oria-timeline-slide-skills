@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Audit the milestone dates, sources and dependencies in this timeline JSON.",
+    "Which recorded dates are outside this timeline’s display window?",
+    "Check this milestone plan for reversed, same-day or cyclic dependencies."
+  ],
+  "should_not_trigger": [
+    "Find today’s ferry schedule on the web.",
+    "Make a new milestone schedule from this vague scope.",
+    "Update project statuses in our account."
+  ]
+}

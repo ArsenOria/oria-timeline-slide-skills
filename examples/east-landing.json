@@ -1,0 +1,18 @@
+{
+  "project": "East Landing trial",
+  "window": {"start": "2027-01-02", "end": "2027-01-20"},
+  "milestones": [
+    {"id": "PRE", "label": "Approve scope", "date": "2027-01-01", "source": "Scope note 2", "status": "complete", "depends_on": []},
+    {"id": "SITE", "label": "Visit site", "date": "2027-01-03", "source": "Visit plan 3", "status": "planned", "depends_on": ["PRE"]},
+    {"id": "SIGN", "label": "Sign notice", "date": "2027-01-03", "source": "Notice 4", "status": "planned", "depends_on": ["SITE"]},
+    {"id": "POST", "label": "Post notice", "date": "2027-01-04", "source": "Notice 5", "status": "planned", "depends_on": ["SIGN"]},
+    {"id": "REVERSE", "label": "Close site", "date": "2027-01-02", "source": "Visit plan 5", "status": "planned", "depends_on": ["SITE"]},
+    {"id": "DATE", "label": "Send map", "date": "2027-01-05", "source": null, "status": "planned", "depends_on": []},
+    {"id": "WAIT", "label": "Review map", "date": "2027-01-07", "source": "Map notes 3", "status": "planned", "depends_on": ["DATE"]},
+    {"id": "REF", "label": "Prepare report", "date": "2027-01-08", "source": "Report plan 2", "status": "planned", "depends_on": ["MISSING", "MISSING"]},
+    {"id": "LOOP-A", "label": "Walk route", "date": "2027-01-10", "source": "Route plan 2", "status": "planned", "depends_on": ["LOOP-B"]},
+    {"id": "LOOP-B", "label": "Check route", "date": "2027-01-12", "source": "Route plan 3", "status": "planned", "depends_on": ["LOOP-A"]},
+    {"id": "AFTER", "label": "Mark route", "date": "2027-01-14", "source": "Route plan 4", "status": "planned", "depends_on": ["LOOP-B"]},
+    {"id": "END", "label": "Review trial", "date": "2027-01-20", "source": "Trial plan 14", "status": "at risk", "depends_on": ["SITE"]}
+  ]
+}

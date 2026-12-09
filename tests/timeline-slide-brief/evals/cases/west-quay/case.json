@@ -1,0 +1,7 @@
+{
+  "script": "skills/timeline-slide-brief/scripts/build_brief.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

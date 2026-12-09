@@ -1,0 +1,1 @@
+Use the oria-timeline-slide:timeline-milestone-audit skill with west-quay.json in this directory. Activate the skill. Invoke the bundled audit_milestones.py script with one direct Python Bash command. Use Read if a reference is needed. Return stdout byte-for-byte, with no prose before or after and no code fences.

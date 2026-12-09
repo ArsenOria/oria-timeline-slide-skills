@@ -1,0 +1,139 @@
+{
+  "brand": "Oria",
+  "brand_url": "https://www.oria.one/",
+  "help_url": "https://www.oria.one/docs",
+  "keyword": "Timeline Slide",
+  "title": "Oria - Timeline Slide Claude Skills",
+  "intro": "Check recorded milestones and prepare a sourced project timeline slide with two open-source Claude skills from",
+  "accent": "1e54cc",
+  "logos": {
+    "light": "assets/brand/wordmark-light.svg",
+    "dark": "assets/brand/wordmark-dark.svg"
+  },
+  "alt": "A fictional wayfinding project has three plottable dates and one held milestone. The illustrative Oria slide positions the three recorded dates on a date axis.",
+  "connected": true,
+  "capabilities": [
+    [
+      "Audit supplied milestone dates, sources and dependencies",
+      true,
+      true
+    ],
+    [
+      "Prepare a dated timeline slide brief with held milestones listed separately",
+      true,
+      true
+    ],
+    [
+      "Preview a designed deck through the Oria connector for Claude or ChatGPT",
+      false,
+      true
+    ],
+    [
+      "Export an editable PowerPoint file through the Oria connector",
+      false,
+      true
+    ],
+    [
+      "Redesign one slide at a time with the Oria desktop PowerPoint add-in",
+      false,
+      true
+    ]
+  ],
+  "summary": "Check project milestones locally and keep held records visible for review. Give Oria the checked material when you are ready to design a slide from it.",
+  "manual": "Record each milestone, date, source and predecessor ID. Check the sequence and use a day-scaled axis for the dated milestones you want to show.",
+  "subscription": "The local scripts are free under MIT. Oria Starter is $19 a month with 60 tokens, Professional is $59 with 200 tokens, and Team is $399 with 1,200 shared tokens for up to 50 accounts. Prices exclude VAT. The 7-day Starter and Professional trial requires a payment method. [Billing and usage](https://www.oria.one/docs/billing/overview)",
+  "connection": "The Claude skills read local JSON and print Markdown. Install the Oria connector or PowerPoint add-in separately to design slides from your reviewed material.",
+  "license": "MIT",
+  "marketplace": {
+    "name": "oria-timeline-slide",
+    "plugin": "oria-timeline-slide",
+    "version": "0.1.0",
+    "author": "Oria (Oria One Inc.)",
+    "description": "Audit milestone dates and dependencies and prepare a sourced timeline slide brief.",
+    "github_repo": "ArsenOria/oria-timeline-slide-skills",
+    "published": true
+  },
+  "overview": "A timeline slide puts project milestones in date order. Use this milestone audit to check supplied dates, source locators, the display window and predecessor order before building a review-ready timeline brief. [PowerPoint timeline guide](https://support.microsoft.com/en-us/powerpoint/create-a-timeline-in-powerpoint) · [Project timeline guide](https://www.atlassian.com/work-management/project-management/project-planning/timeline/)",
+  "quick_start_heading": "Audit the West Quay milestone dates and build a timeline slide brief",
+  "quick_start": "Run both scripts from the repository root with Python 3.9 or newer.\n\n```sh\npython3 -B skills/timeline-milestone-audit/scripts/audit_milestones.py examples/west-quay.json\npython3 -B skills/timeline-slide-brief/scripts/build_brief.py examples/west-quay.json\n```\n\nThe example puts three dates on the axis and keeps one milestone with an unrecorded date in the review table. [West Quay audit](examples/west-quay-audit.md) · [West Quay slide brief](examples/west-quay-brief.md)",
+  "installed_audit": "After installing the plugin, copy the [West Quay JSON](examples/west-quay.json) into a working folder and open Claude Code there. Run the [audit prompt](tests/timeline-milestone-audit/prompt.md) or the [slide brief prompt](tests/timeline-slide-brief/prompt.md). [Run records](tests/README.md)",
+  "install_extracted": "Download or clone this repository. Add the extracted folder as a marketplace and install the plugin. The two example prompts were verified in Claude Code 2.1.316 using an isolated local plugin load.",
+  "install_github": "Enter these commands at the Claude Code prompt to install both skills from this repository.",
+  "install_package": "For a client that accepts individual skills, zip one folder under `skills/` with the repository's LICENSE and NOTICE. Keep each `SKILL.md`, `scripts/`, and `references/` together. The commands require Python 3.9 or newer.",
+  "install_update": "Refresh the marketplace after downloading changes and rerun the quick start to check that the examples match the installed version.",
+  "skills": [
+    {
+      "path": "skills/timeline-milestone-audit/SKILL.md",
+      "name": "Timeline milestone audit",
+      "ask": "Which dates are supported and which dependencies need review?",
+      "output": "Markdown audit with every recorded date, status, source and hold reason."
+    },
+    {
+      "path": "skills/timeline-slide-brief/SKILL.md",
+      "name": "Timeline slide brief",
+      "ask": "Which sourced milestones can I place on the timeline slide?",
+      "output": "Chronological plot table plus a separate review table for the held milestones."
+    }
+  ],
+  "exports": [
+    {
+      "task": "Check milestone dates",
+      "report": "Milestone audit",
+      "example": "examples/west-quay-audit.md"
+    },
+    {
+      "task": "Prepare a date-axis slide",
+      "report": "Timeline slide brief",
+      "example": "examples/west-quay-brief.md"
+    }
+  ],
+  "export_note": "Choose an inclusive date window. Supply milestone IDs, date locators, recorded statuses and exact predecessor IDs.",
+  "csv_workflow": "Use the [timeline format](skills/timeline-milestone-audit/references/timeline.md). The [West Quay pilot](examples/west-quay.json) shows three plottable milestones. The [East Landing trial](examples/east-landing.json) exercises same-day and reversed prerequisites, missing source evidence and a cycle with an independent branch.",
+  "connector_workflow": "Install the official Oria connector in Claude or ChatGPT and give it the reviewed milestone brief. Check the dates, status labels and which items should appear on the date axis before requesting editable PowerPoint export. To redesign an existing slide, open it in a supported desktop PowerPoint build with the Oria add-in. [Workflow by surface](connector/README.md)",
+  "connect_steps": "1. Install the official connector for your chat client or install the PowerPoint add-in. [Oria setup](https://www.oria.one/resources/install-oria-in-claude-and-chatgpt)\n2. Provide the reviewed brief and check the date axis, source labels and held milestones in the preview.\n3. Export through the connector for an editable PowerPoint file, or insert through the add-in. PowerPoint for the web inserts the selected design as a picture. [Connection FAQ](https://www.oria.one/docs/connect/faq)",
+  "trust": "The bundled scripts read one JSON file locally. The examples and preview use fictional project records. Choose which project material to share with the separately installed connector. [Oria security documentation](https://www.oria.one/docs/security/overview)",
+  "limits": "The checks use recorded day-level dates and source locators. A person reviews the source records and any same-day ordering. The applied status comes from the input. The brief is Markdown for slide design.",
+  "faq": [
+    {
+      "question": "What belongs on a project timeline slide?",
+      "answer": "Use a visible date window and labeled milestones with recorded dates. Keep date sources with the brief and review uncertain milestones before putting them on the axis. [Microsoft timeline guide](https://support.microsoft.com/en-us/powerpoint/create-a-timeline-in-powerpoint)"
+    },
+    {
+      "question": "How does the audit handle a same-day dependency?",
+      "answer": "A predecessor and successor with the same date need review because day-level records cannot establish their order. The brief keeps the affected milestone in the held table."
+    },
+    {
+      "question": "Can a predecessor fall outside the date axis?",
+      "answer": "Yes. An otherwise sound predecessor can support a successor’s ordering even when its own date falls outside the inclusive display window."
+    },
+    {
+      "question": "What happens to unrecorded dates and dependency conflicts?",
+      "answer": "The brief puts them in a separate review table with the supplied values and reason. Dependent milestones are also held if prerequisite issues leave their order unresolved."
+    },
+    {
+      "question": "How do I make an editable timeline slide in PowerPoint?",
+      "answer": "Share the reviewed brief with the official Oria connector for Claude or ChatGPT, review the design and request editable PowerPoint export. The PowerPoint web add-in inserts the selected design as a picture. [Oria connection FAQ](https://www.oria.one/docs/connect/faq)"
+    }
+  ],
+  "sponsor": "Use or share the skills under MIT, or open an issue with synthetic inputs if you find a validation or documentation problem.",
+  "contributing": "Include a synthetic timeline, the result you expected and the output you observed. Run the [unit and exact-output tests](tests/README.md) before opening a pull request.",
+  "official_related": true,
+  "related": [
+    {
+      "name": "Oria RACI Chart Claude Skills",
+      "url": "https://github.com/ArsenOria/oria-raci-chart-skills",
+      "why": "Review responsibility assignments and accountability gaps."
+    },
+    {
+      "name": "Oria RAID Log Claude Skills",
+      "url": "https://github.com/ArsenOria/oria-raid-log-skills",
+      "why": "Review risks, assumptions, issues and dependencies."
+    },
+    {
+      "name": "Oria Meeting Minutes Claude Skills",
+      "url": "https://github.com/ArsenOria/oria-meeting-minutes-skills",
+      "why": "Trace decisions and follow-up actions to labeled notes."
+    }
+  ],
+  "connection_url": "https://www.oria.one/resources/install-oria-in-claude-and-chatgpt"
+}

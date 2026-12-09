@@ -1,0 +1,7 @@
+{
+  "script": "skills/timeline-milestone-audit/scripts/audit_milestones.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

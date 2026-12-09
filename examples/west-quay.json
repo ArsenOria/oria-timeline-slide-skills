@@ -1,0 +1,10 @@
+{
+  "project": "West Quay wayfinding pilot",
+  "window": {"start": "2026-12-01", "end": "2026-12-23"},
+  "milestones": [
+    {"id": "M-PLAN", "label": "Sign off plan", "date": "2026-12-04", "source": "Decision log, item 4", "status": "complete", "depends_on": []},
+    {"id": "M-FIELD", "label": "Install signs", "date": "2026-12-09", "source": "Work order, line 7", "status": "planned", "depends_on": ["M-PLAN"]},
+    {"id": "M-PILOT", "label": "Open pilot", "date": "2026-12-18", "source": "Pilot plan, item 3", "status": "at risk", "depends_on": ["M-FIELD"]},
+    {"id": "M-RETRO", "label": "Review feedback", "date": null, "source": "Pilot plan, item 5", "status": "planned", "depends_on": ["M-PILOT"]}
+  ]
+}
